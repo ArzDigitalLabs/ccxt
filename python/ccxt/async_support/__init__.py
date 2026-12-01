@@ -4,7 +4,7 @@
 
 # -----------------------------------------------------------------------------
 
-__version__ = '4.24.4'
+__version__ = '4.25.0'
 
 # -----------------------------------------------------------------------------
 
@@ -233,6 +233,7 @@ from ccxt.async_support.wavesexchange import wavesexchange                      
 from ccxt.async_support.whitebit import whitebit                                # noqa: F401
 from ccxt.async_support.woo import woo                                          # noqa: F401
 from ccxt.async_support.woofipro import woofipro                                # noqa: F401
+from ccxt.async_support.xpay import xpay                                        # noqa: F401
 from ccxt.async_support.xt import xt                                            # noqa: F401
 from ccxt.async_support.yobit import yobit                                      # noqa: F401
 from ccxt.async_support.zaif import zaif                                        # noqa: F401
@@ -412,6 +413,7 @@ exchanges = [
     'whitebit',
     'woo',
     'woofipro',
+    'xpay',
     'xt',
     'yobit',
     'zaif',

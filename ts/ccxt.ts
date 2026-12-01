@@ -40,7 +40,7 @@ import {BaseError, ExchangeError, AuthenticationError, PermissionDenied, Account
 //-----------------------------------------------------------------------------
 // this is updated by vss.js when building
 
-const version = '4.24.4';
+const version = '4.25.0';
 
 (Exchange as any).ccxtVersion = version
 
@@ -215,6 +215,7 @@ import wavesexchange from  './src/wavesexchange.js'
 import whitebit from  './src/whitebit.js'
 import woo from  './src/woo.js'
 import woofipro from  './src/woofipro.js'
+import xpay from  './src/xpay.js'
 import xt from  './src/xt.js'
 import yobit from  './src/yobit.js'
 import zaif from  './src/zaif.js'
@@ -469,6 +470,7 @@ const exchanges = {
     'whitebit':               whitebit,
     'woo':                    woo,
     'woofipro':               woofipro,
+    'xpay':                   xpay,
     'xt':                     xt,
     'yobit':                  yobit,
     'zaif':                   zaif,
@@ -866,6 +868,7 @@ export {
     whitebit,
     woo,
     woofipro,
+    xpay,
     xt,
     yobit,
     zaif,

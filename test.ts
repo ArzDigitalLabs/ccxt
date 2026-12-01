@@ -1,6 +1,6 @@
 import ccxt from './ts/ccxt.js';
 
-const exchange = new ccxt.poulyar ({
+const exchange = new ccxt.xpay ({
     'enableRateLimit': true,
 });
 
@@ -24,15 +24,28 @@ function printTickers (label, tickers) {
         bid: ticker['bid'],
         ask: ticker['ask'],
         last: ticker['last'],
+        percentage: ticker['percentage'],
     })));
 }
 
 async function main () {
-    const otcMarkets = await exchange.fetchMarkets ();
-    printMarkets ('otc', otcMarkets);
+    const markets = await exchange.fetchMarkets ();
+    printMarkets ('spot', markets);
+    const symbols = markets.map ((market) => market['symbol']);
+    console.log ('USDT/USDT present (should be false):', symbols.includes ('USDT/USDT'));
 
-    const otcTickers = await exchange.fetchTickers ();
-    printTickers ('otc', otcTickers);
+    const tickers = await exchange.fetchTickers ();
+    printTickers ('all', tickers);
+
+    const irt = await exchange.fetchTickers ([ 'BTC/IRT', 'ETH/IRT', 'USDT/IRT' ]);
+    printTickers ('IRT', irt);
+
+    const usdt = await exchange.fetchTickers ([ 'BTC/USDT', 'ETH/USDT', 'TRX/USDT' ]);
+    printTickers ('USDT', usdt);
+
+    const ticker = await exchange.fetchTicker ('BTC/IRT');
+    console.log ('');
+    console.log ('fetchTicker BTC/IRT:', { bid: ticker['bid'], ask: ticker['ask'], last: ticker['last'] });
 }
 
 main ();
