@@ -3475,6 +3475,7 @@ retrieves data on all markets for abantether
 * [whitebit](/exchanges/whitebit.md#whitebitfetchmarkets)
 * [woo](/exchanges/woo.md#woofetchmarkets)
 * [woofipro](/exchanges/woofipro.md#woofiprofetchmarkets)
+* [xpay](/exchanges/xpay.md#xpayfetchmarkets)
 * [xt](/exchanges/xt.md#xtfetchmarkets)
 * [yobit](/exchanges/yobit.md#yobitfetchmarkets)
 * [zaif](/exchanges/zaif.md#zaiffetchmarkets)
@@ -5266,6 +5267,7 @@ fetches a price ticker, a statistical calculation with the information calculate
 * [wallex](/exchanges/wallex.md#wallexfetchticker)
 * [wavesexchange](/exchanges/wavesexchange.md#wavesexchangefetchticker)
 * [whitebit](/exchanges/whitebit.md#whitebitfetchticker)
+* [xpay](/exchanges/xpay.md#xpayfetchticker)
 * [xt](/exchanges/xt.md#xtfetchticker)
 * [yobit](/exchanges/yobit.md#yobitfetchticker)
 * [zaif](/exchanges/zaif.md#zaiffetchticker)
@@ -5441,6 +5443,7 @@ fetches price tickers for multiple markets, statistical information calculated o
 * [wallex](/exchanges/wallex.md#wallexfetchtickers)
 * [wavesexchange](/exchanges/wavesexchange.md#wavesexchangefetchtickers)
 * [whitebit](/exchanges/whitebit.md#whitebitfetchtickers)
+* [xpay](/exchanges/xpay.md#xpayfetchtickers)
 * [xt](/exchanges/xt.md#xtfetchtickers)
 * [yobit](/exchanges/yobit.md#yobitfetchtickers)
 

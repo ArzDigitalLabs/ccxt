@@ -22,7 +22,7 @@
 
 # ----------------------------------------------------------------------------
 
-__version__ = '4.24.4'
+__version__ = '4.25.0'
 
 # ----------------------------------------------------------------------------
 
@@ -253,6 +253,7 @@ from ccxt.wavesexchange import wavesexchange                          # noqa: F4
 from ccxt.whitebit import whitebit                                    # noqa: F401
 from ccxt.woo import woo                                              # noqa: F401
 from ccxt.woofipro import woofipro                                    # noqa: F401
+from ccxt.xpay import xpay                                            # noqa: F401
 from ccxt.xt import xt                                                # noqa: F401
 from ccxt.yobit import yobit                                          # noqa: F401
 from ccxt.zaif import zaif                                            # noqa: F401
@@ -432,6 +433,7 @@ exchanges = [
     'whitebit',
     'woo',
     'woofipro',
+    'xpay',
     'xt',
     'yobit',
     'zaif',
