@@ -1,7 +1,8 @@
-import ccxt from './ts/ccxt.js';
+import orangex from './ts/src/orangex.js';
 
-const exchange = new ccxt.xpay ({
+const exchange = new orangex ({
     'enableRateLimit': true,
+    'timeout': 30000,
 });
 
 function printMarkets (label, markets) {
@@ -12,6 +13,7 @@ function printMarkets (label, markets) {
         id: market['id'],
         type: market['type'],
         spot: market['spot'],
+        active: market['active'],
     })));
 }
 
@@ -24,28 +26,30 @@ function printTickers (label, tickers) {
         bid: ticker['bid'],
         ask: ticker['ask'],
         last: ticker['last'],
-        percentage: ticker['percentage'],
+        baseVolume: ticker['baseVolume'],
+        quoteVolume: ticker['quoteVolume'],
     })));
 }
 
 async function main () {
     const markets = await exchange.fetchMarkets ();
     printMarkets ('spot', markets);
-    const symbols = markets.map ((market) => market['symbol']);
-    console.log ('USDT/USDT present (should be false):', symbols.includes ('USDT/USDT'));
+    exchange.setMarkets (markets);
 
     const tickers = await exchange.fetchTickers ();
     printTickers ('all', tickers);
 
-    const irt = await exchange.fetchTickers ([ 'BTC/IRT', 'ETH/IRT', 'USDT/IRT' ]);
-    printTickers ('IRT', irt);
+    const filtered = await exchange.fetchTickers ([ 'BTC/USDT', 'ETH/USDT' ]);
+    printTickers ('filtered', filtered);
 
-    const usdt = await exchange.fetchTickers ([ 'BTC/USDT', 'ETH/USDT', 'TRX/USDT' ]);
-    printTickers ('USDT', usdt);
-
-    const ticker = await exchange.fetchTicker ('BTC/IRT');
+    const ticker = await exchange.fetchTicker ('BTC/USDT');
     console.log ('');
-    console.log ('fetchTicker BTC/IRT:', { bid: ticker['bid'], ask: ticker['ask'], last: ticker['last'] });
+    console.log ('fetchTicker BTC/USDT:', ticker);
 }
 
-main ();
+main ().catch ((error) => {
+    console.error ('OrangeX test failed:', error);
+    process.exitCode = 1;
+}).finally (async () => {
+    await exchange.close ();
+});
