@@ -22,7 +22,7 @@
 
 # ----------------------------------------------------------------------------
 
-__version__ = '4.25.0'
+__version__ = '4.26.0'
 
 # ----------------------------------------------------------------------------
 
@@ -215,6 +215,7 @@ from ccxt.okx import okx                                              # noqa: F4
 from ccxt.okxus import okxus                                          # noqa: F401
 from ccxt.ompfinex import ompfinex                                    # noqa: F401
 from ccxt.onetrading import onetrading                                # noqa: F401
+from ccxt.orangex import orangex                                      # noqa: F401
 from ccxt.ourbit import ourbit                                        # noqa: F401
 from ccxt.oxfun import oxfun                                          # noqa: F401
 from ccxt.p2b import p2b                                              # noqa: F401
@@ -395,6 +396,7 @@ exchanges = [
     'okxus',
     'ompfinex',
     'onetrading',
+    'orangex',
     'ourbit',
     'oxfun',
     'p2b',

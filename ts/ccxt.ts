@@ -40,7 +40,7 @@ import {BaseError, ExchangeError, AuthenticationError, PermissionDenied, Account
 //-----------------------------------------------------------------------------
 // this is updated by vss.js when building
 
-const version = '4.25.0';
+const version = '4.26.0';
 
 (Exchange as any).ccxtVersion = version
 
@@ -177,6 +177,7 @@ import okx from  './src/okx.js'
 import okxus from  './src/okxus.js'
 import ompfinex from  './src/ompfinex.js'
 import onetrading from  './src/onetrading.js'
+import orangex from  './src/orangex.js'
 import ourbit from  './src/ourbit.js'
 import oxfun from  './src/oxfun.js'
 import p2b from  './src/p2b.js'
@@ -432,6 +433,7 @@ const exchanges = {
     'okxus':                  okxus,
     'ompfinex':               ompfinex,
     'onetrading':             onetrading,
+    'orangex':                orangex,
     'ourbit':                 ourbit,
     'oxfun':                  oxfun,
     'p2b':                    p2b,
@@ -830,6 +832,7 @@ export {
     okxus,
     ompfinex,
     onetrading,
+    orangex,
     ourbit,
     oxfun,
     p2b,
