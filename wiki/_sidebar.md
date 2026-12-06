@@ -81,6 +81,7 @@
 	- [derive](exchanges/derive.md)
 	- [digifinex](exchanges/digifinex.md)
 	- [digikalagold](exchanges/digikalagold.md)
+	- [efex](exchanges/efex.md)
 	- [ellipx](exchanges/ellipx.md)
 	- [eterex()](exchanges/eterex().md)
 	- [excoino()](exchanges/excoino().md)

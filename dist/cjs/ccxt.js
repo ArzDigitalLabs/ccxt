@@ -87,6 +87,7 @@ var deribit = require('./src/deribit.js');
 var derive = require('./src/derive.js');
 var digifinex = require('./src/digifinex.js');
 var digikalagold = require('./src/digikalagold.js');
+var efex = require('./src/efex.js');
 var ellipx = require('./src/ellipx.js');
 var eterex = require('./src/eterex.js');
 var excoino = require('./src/excoino.js');
@@ -267,7 +268,7 @@ var xt$1 = require('./src/pro/xt.js');
 
 //-----------------------------------------------------------------------------
 // this is updated by vss.js when building
-const version = '4.26.0';
+const version = '4.27.0';
 Exchange["default"].ccxtVersion = version;
 const exchanges = {
     'abantether': abantether["default"],
@@ -345,6 +346,7 @@ const exchanges = {
     'derive': derive["default"],
     'digifinex': digifinex["default"],
     'digikalagold': digikalagold["default"],
+    'efex': efex["default"],
     'ellipx': ellipx["default"],
     'eterex': eterex["default"],
     'excoino': excoino["default"],
@@ -651,6 +653,7 @@ exports.deribit = deribit["default"];
 exports.derive = derive["default"];
 exports.digifinex = digifinex["default"];
 exports.digikalagold = digikalagold["default"];
+exports.efex = efex["default"];
 exports.ellipx = ellipx["default"];
 exports.eterex = eterex["default"];
 exports.excoino = excoino["default"];

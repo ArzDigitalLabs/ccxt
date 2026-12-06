@@ -4,7 +4,7 @@
 
 # -----------------------------------------------------------------------------
 
-__version__ = '4.26.0'
+__version__ = '4.27.0'
 
 # -----------------------------------------------------------------------------
 
@@ -139,6 +139,7 @@ from ccxt.async_support.deribit import deribit                                  
 from ccxt.async_support.derive import derive                                    # noqa: F401
 from ccxt.async_support.digifinex import digifinex                              # noqa: F401
 from ccxt.async_support.digikalagold import digikalagold                        # noqa: F401
+from ccxt.async_support.efex import efex                                        # noqa: F401
 from ccxt.async_support.ellipx import ellipx                                    # noqa: F401
 from ccxt.async_support.eterex import eterex                                    # noqa: F401
 from ccxt.async_support.excoino import excoino                                  # noqa: F401
@@ -320,6 +321,7 @@ exchanges = [
     'derive',
     'digifinex',
     'digikalagold',
+    'efex',
     'ellipx',
     'eterex',
     'excoino',
