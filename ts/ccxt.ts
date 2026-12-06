@@ -40,7 +40,7 @@ import {BaseError, ExchangeError, AuthenticationError, PermissionDenied, Account
 //-----------------------------------------------------------------------------
 // this is updated by vss.js when building
 
-const version = '4.26.0';
+const version = '4.27.0';
 
 (Exchange as any).ccxtVersion = version
 
@@ -121,6 +121,7 @@ import deribit from  './src/deribit.js'
 import derive from  './src/derive.js'
 import digifinex from  './src/digifinex.js'
 import digikalagold from  './src/digikalagold.js'
+import efex from  './src/efex.js'
 import ellipx from  './src/ellipx.js'
 import eterex from  './src/eterex.js'
 import excoino from  './src/excoino.js'
@@ -377,6 +378,7 @@ const exchanges = {
     'derive':                 derive,
     'digifinex':              digifinex,
     'digikalagold':           digikalagold,
+    'efex':                   efex,
     'ellipx':                 ellipx,
     'eterex':                 eterex,
     'excoino':                excoino,
@@ -776,6 +778,7 @@ export {
     derive,
     digifinex,
     digikalagold,
+    efex,
     ellipx,
     eterex,
     excoino,
