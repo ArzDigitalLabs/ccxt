@@ -36,11 +36,11 @@ class exino extends Exchange {
             'urls' => array(
                 'logo' => 'https://exino.org/favicon.ico',
                 'api' => array(
-                    'public' => 'https://exino.org/api',
+                    'public' => 'https://exino.org/gateway',
                 ),
                 'www' => 'https://exino.org',
                 'doc' => array(
-                    'https://exino.org/api/crypto/v2/public/market',
+                    'https://exino.org/gateway/crypto/v2/public/market',
                 ),
             ),
             'api' => array(
@@ -57,7 +57,7 @@ class exino extends Exchange {
         return Async\async(function () use ($params) {
             /**
              * retrieves all OTC markets for exino
-             * @see https://exino.org/api/crypto/v2/public/market
+             * @see https://exino.org/gateway/crypto/v2/public/market
              * @param {array} [$params] extra parameters specific to the exchange API endpoint
              * @return {array[]} an array of market structures
              */
@@ -136,7 +136,7 @@ class exino extends Exchange {
         return Async\async(function () use ($symbols, $params) {
             /**
              * fetches OTC tickers for all exino assets
-             * @see https://exino.org/api/crypto/v2/public/market
+             * @see https://exino.org/gateway/crypto/v2/public/market
              * @param {string[]|null} $symbols unified $symbols of the markets to fetch
              * @param {array} [$params] extra parameters specific to the exchange API endpoint
              * @return {array} a dictionary of $ticker structures

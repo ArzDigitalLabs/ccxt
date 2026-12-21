@@ -81,6 +81,7 @@ ccxt/deribit.py
 ccxt/derive.py
 ccxt/digifinex.py
 ccxt/digikalagold.py
+ccxt/efex.py
 ccxt/ellipx.py
 ccxt/eterex.py
 ccxt/excoino.py
@@ -137,6 +138,7 @@ ccxt/okx.py
 ccxt/okxus.py
 ccxt/ompfinex.py
 ccxt/onetrading.py
+ccxt/orangex.py
 ccxt/ourbit.py
 ccxt/oxfun.py
 ccxt/p2b.py
@@ -175,6 +177,7 @@ ccxt/wavesexchange.py
 ccxt/whitebit.py
 ccxt/woo.py
 ccxt/woofipro.py
+ccxt/xpay.py
 ccxt/xt.py
 ccxt/yobit.py
 ccxt/zaif.py
@@ -259,6 +262,7 @@ ccxt/abstract/deribit.py
 ccxt/abstract/derive.py
 ccxt/abstract/digifinex.py
 ccxt/abstract/digikalagold.py
+ccxt/abstract/efex.py
 ccxt/abstract/ellipx.py
 ccxt/abstract/eterex.py
 ccxt/abstract/excoino.py
@@ -315,6 +319,7 @@ ccxt/abstract/okx.py
 ccxt/abstract/okxus.py
 ccxt/abstract/ompfinex.py
 ccxt/abstract/onetrading.py
+ccxt/abstract/orangex.py
 ccxt/abstract/ourbit.py
 ccxt/abstract/oxfun.py
 ccxt/abstract/p2b.py
@@ -353,6 +358,7 @@ ccxt/abstract/wavesexchange.py
 ccxt/abstract/whitebit.py
 ccxt/abstract/woo.py
 ccxt/abstract/woofipro.py
+ccxt/abstract/xpay.py
 ccxt/abstract/xt.py
 ccxt/abstract/yobit.py
 ccxt/abstract/zaif.py
@@ -437,6 +443,7 @@ ccxt/async_support/deribit.py
 ccxt/async_support/derive.py
 ccxt/async_support/digifinex.py
 ccxt/async_support/digikalagold.py
+ccxt/async_support/efex.py
 ccxt/async_support/ellipx.py
 ccxt/async_support/eterex.py
 ccxt/async_support/excoino.py
@@ -493,6 +500,7 @@ ccxt/async_support/okx.py
 ccxt/async_support/okxus.py
 ccxt/async_support/ompfinex.py
 ccxt/async_support/onetrading.py
+ccxt/async_support/orangex.py
 ccxt/async_support/ourbit.py
 ccxt/async_support/oxfun.py
 ccxt/async_support/p2b.py
@@ -531,6 +539,7 @@ ccxt/async_support/wavesexchange.py
 ccxt/async_support/whitebit.py
 ccxt/async_support/woo.py
 ccxt/async_support/woofipro.py
+ccxt/async_support/xpay.py
 ccxt/async_support/xt.py
 ccxt/async_support/yobit.py
 ccxt/async_support/zaif.py
