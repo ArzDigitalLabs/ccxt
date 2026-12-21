@@ -1,9 +1,10 @@
 import orangex from './ts/src/orangex.js';
+import exino from './ts/src/exino.js';
 
-const exchange = new orangex ({
+const options = {
     'enableRateLimit': true,
     'timeout': 30000,
-});
+};
 
 function printMarkets (label, markets) {
     console.log ('');
@@ -31,25 +32,30 @@ function printTickers (label, tickers) {
     })));
 }
 
-async function main () {
+async function testExchange (exchange: orangex | exino) {
+    const label = exchange.name;
     const markets = await exchange.fetchMarkets ();
-    printMarkets ('spot', markets);
+    printMarkets (label, markets);
     exchange.setMarkets (markets);
 
     const tickers = await exchange.fetchTickers ();
-    printTickers ('all', tickers);
+    printTickers (label + ' all', tickers);
 
     const filtered = await exchange.fetchTickers ([ 'BTC/USDT', 'ETH/USDT' ]);
-    printTickers ('filtered', filtered);
+    printTickers (label + ' filtered', filtered);
 
     const ticker = await exchange.fetchTicker ('BTC/USDT');
     console.log ('');
-    console.log ('fetchTicker BTC/USDT:', ticker);
+    console.log (label + ' fetchTicker BTC/USDT:', ticker);
 }
 
-main ().catch ((error) => {
-    console.error ('OrangeX test failed:', error);
-    process.exitCode = 1;
-}).finally (async () => {
-    await exchange.close ();
-});
+for (const exchange of [ new exino (options), new orangex (options) ]) {
+    try {
+        await testExchange (exchange);
+    } catch (error) {
+        console.error (exchange.name + ' test failed:', error);
+        process.exitCode = 1;
+    } finally {
+        await exchange.close ();
+    }
+}

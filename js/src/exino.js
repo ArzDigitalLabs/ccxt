@@ -32,11 +32,11 @@ export default class exino extends Exchange {
             'urls': {
                 'logo': 'https://exino.org/favicon.ico',
                 'api': {
-                    'public': 'https://exino.org/api',
+                    'public': 'https://exino.org/gateway',
                 },
                 'www': 'https://exino.org',
                 'doc': [
-                    'https://exino.org/api/crypto/v2/public/market',
+                    'https://exino.org/gateway/crypto/v2/public/market',
                 ],
             },
             'api': {
@@ -53,7 +53,7 @@ export default class exino extends Exchange {
          * @method
          * @name exino#fetchMarkets
          * @description retrieves all OTC markets for exino
-         * @see https://exino.org/api/crypto/v2/public/market
+         * @see https://exino.org/gateway/crypto/v2/public/market
          * @param {object} [params] extra parameters specific to the exchange API endpoint
          * @returns {object[]} an array of market structures
          */
@@ -130,7 +130,7 @@ export default class exino extends Exchange {
          * @method
          * @name exino#fetchTickers
          * @description fetches OTC tickers for all exino assets
-         * @see https://exino.org/api/crypto/v2/public/market
+         * @see https://exino.org/gateway/crypto/v2/public/market
          * @param {string[]|undefined} symbols unified symbols of the markets to fetch
          * @param {object} [params] extra parameters specific to the exchange API endpoint
          * @returns {object} a dictionary of ticker structures

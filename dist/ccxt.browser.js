@@ -172244,11 +172244,11 @@ class exino extends _abstract_exino_js__WEBPACK_IMPORTED_MODULE_0__/* ["default"
             'urls': {
                 'logo': 'https://exino.org/favicon.ico',
                 'api': {
-                    'public': 'https://exino.org/api',
+                    'public': 'https://exino.org/gateway',
                 },
                 'www': 'https://exino.org',
                 'doc': [
-                    'https://exino.org/api/crypto/v2/public/market',
+                    'https://exino.org/gateway/crypto/v2/public/market',
                 ],
             },
             'api': {
@@ -172265,7 +172265,7 @@ class exino extends _abstract_exino_js__WEBPACK_IMPORTED_MODULE_0__/* ["default"
          * @method
          * @name exino#fetchMarkets
          * @description retrieves all OTC markets for exino
-         * @see https://exino.org/api/crypto/v2/public/market
+         * @see https://exino.org/gateway/crypto/v2/public/market
          * @param {object} [params] extra parameters specific to the exchange API endpoint
          * @returns {object[]} an array of market structures
          */
@@ -172342,7 +172342,7 @@ class exino extends _abstract_exino_js__WEBPACK_IMPORTED_MODULE_0__/* ["default"
          * @method
          * @name exino#fetchTickers
          * @description fetches OTC tickers for all exino assets
-         * @see https://exino.org/api/crypto/v2/public/market
+         * @see https://exino.org/gateway/crypto/v2/public/market
          * @param {string[]|undefined} symbols unified symbols of the markets to fetch
          * @param {object} [params] extra parameters specific to the exchange API endpoint
          * @returns {object} a dictionary of ticker structures
@@ -439622,7 +439622,7 @@ SOFTWARE.
 
 //-----------------------------------------------------------------------------
 // this is updated by vss.js when building
-const ccxt_version = '4.27.0';
+const ccxt_version = '4.27.1';
 ccxt_src_base_Exchange_js_WEBPACK_IMPORTED_MODULE_0_/* .Exchange */ .k.ccxtVersion = ccxt_version;
 //-----------------------------------------------------------------------------
 

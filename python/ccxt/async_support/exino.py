@@ -35,11 +35,11 @@ class exino(Exchange, ImplicitAPI):
             'urls': {
                 'logo': 'https://exino.org/favicon.ico',
                 'api': {
-                    'public': 'https://exino.org/api',
+                    'public': 'https://exino.org/gateway',
                 },
                 'www': 'https://exino.org',
                 'doc': [
-                    'https://exino.org/api/crypto/v2/public/market',
+                    'https://exino.org/gateway/crypto/v2/public/market',
                 ],
             },
             'api': {
@@ -54,7 +54,7 @@ class exino(Exchange, ImplicitAPI):
     async def fetch_markets(self, params={}) -> List[Market]:
         """
         retrieves all OTC markets for exino
-        https://exino.org/api/crypto/v2/public/market
+        https://exino.org/gateway/crypto/v2/public/market
         :param dict [params]: extra parameters specific to the exchange API endpoint
         :returns dict[]: an array of market structures
         """
@@ -125,7 +125,7 @@ class exino(Exchange, ImplicitAPI):
     async def fetch_tickers(self, symbols: Strings = None, params={}) -> Tickers:
         """
         fetches OTC tickers for all exino assets
-        https://exino.org/api/crypto/v2/public/market
+        https://exino.org/gateway/crypto/v2/public/market
         :param str[]|None symbols: unified symbols of the markets to fetch
         :param dict [params]: extra parameters specific to the exchange API endpoint
         :returns dict: a dictionary of ticker structures
